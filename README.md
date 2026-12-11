@@ -64,6 +64,7 @@ pnpm dev
 - Web: http://localhost:3000
 - API health: http://localhost:4000/health
 - Example lookup: http://localhost:4000/users/octocat
+- Postman Collection: https://github.com/jmgjuezan/github-user-lookup/tree/master/apps/api/requests
 
 ## Build and quality checks
 
