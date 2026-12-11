@@ -1,0 +1,25 @@
+{
+  "info": {
+    "_postman_id": "0f8b8b17-8b4c-4aaf-9f65-lookup00000001",
+    "name": "GitHub User Lookup API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{ "key": "baseUrl", "value": "http://localhost:4000" }],
+  "item": [
+    {
+      "name": "Small account - octocat",
+      "request": { "method": "GET", "url": "{{baseUrl}}/users/octocat" }
+    },
+    {
+      "name": "Large account - sindresorhus",
+      "request": { "method": "GET", "url": "{{baseUrl}}/users/sindresorhus" }
+    },
+    {
+      "name": "Non-existent user",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/users/this-user-definitely-does-not-exist-99999"
+      }
+    }
+  ]
+}
